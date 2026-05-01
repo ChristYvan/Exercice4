@@ -1,0 +1,2 @@
+class COD extends BankAccount {
+}
